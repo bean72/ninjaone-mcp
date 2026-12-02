@@ -1,5 +1,6 @@
 # NinjaOne MCP Server
 
+
 A Model Context Protocol (MCP) server for interacting with NinjaOne, featuring a decision tree architecture for efficient tool loading.
 
 
